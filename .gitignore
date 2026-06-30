@@ -1,0 +1,24 @@
+# OS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+backend/tickets.db
+backend/
+backend/pytest.ini
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Misc
+tz.pdf
