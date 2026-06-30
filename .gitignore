@@ -12,13 +12,20 @@ __pycache__/
 .venv/
 venv/
 backend/tickets.db
-backend/
-backend/pytest.ini
+backend/test_*.py
+backend/tests/
+backend/test_*.db
 
 # Node
 node_modules/
 dist/
 .vite/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/coverage/
+frontend/*.test.*
+frontend/**/*.test.*
 
 # Misc
 tz.pdf
